@@ -1,0 +1,221 @@
+deal_id,company,industry,region,deal_owner,stage,deal_value_usd,created_date,close_date,source
+D-1001,Atlas Engineering,pharma,LATAM,A. Sharma,Negotiation,43000,2025-01-13,,Inbound
+D-1002,BlueRiver Logistics,Logistics,EMEA,M. Costa,Discovery,113000,2025-04-30,,Partner
+D-1003,Nordic Plasma,Engineering,APAC,A. Sharma,Qualified,62000,2025-01-04,,Inbound
+D-1004,Ironclad Systems,pharma,LATAM,A. Sharma,Qualified,52000,2025-07-03,,Partner
+D-1005,Sterling Devices,Financial Services,North America,R. Nair,Qualified,81000,2025-07-05,,Inbound
+D-1006,Verda Life Sciences,Engineering,APAC,P. Iyer,Proposal,54000,2025-08-21,,Inbound
+D-1007,Keystone Financial,Financial Services,EMEA,P. Iyer,Negotiation,39000,2025-03-29,,Referral
+D-1008,Cornerstone Build Co,Engineering,APAC,R. Nair,Closed Won,48000,2025-01-29,2025-04-17,Event
+D-1009,Aether Analytics,Financial Services,LATAM,L. Zhang,Proposal,26000,2025-08-23,,Event
+D-1010,Atlas Engineering,Life Sciences,EMEA,P. Iyer,Qualified,73000,2025-03-12,,Event
+D-1011,Cobalt Diagnostics,Pharma,North America,P. Iyer,Negotiation,339000,2025-07-17,,Partner
+D-1012,Helix Biologics,Financial Services,EMEA,L. Zhang,Closed Won,63000,2025-06-24,2025-08-11,Inbound
+D-1013,Vantage Capital,Pharma,APAC,M. Costa,Closed Lost,33000,2025-06-02,2025-10-29,Inbound
+D-1014,Northwind Energy,pharma,North America,P. Iyer,Discovery,47000,2025-07-05,,Event
+D-1015,Cobalt Diagnostics,Logistics,EMEA,L. Zhang,Closed Won,,2025-09-30,2025-11-21,Outbound
+D-1016,Sterling Devices,Engineering,North America,J. Okafor,Closed Won,64000,2025-07-24,2025-11-16,Inbound
+D-1017,Meridian Pharma,Engineering,North America,A. Sharma,Negotiation,83000,2025-04-28,,Referral
+D-1018,Nordic Plasma,Pharma ,EMEA,M. Costa,Discovery,209000,2025-05-02,,Event
+D-1019,Ironclad Systems,Pharma,North America,A. Sharma,Qualified,53000,2025-02-19,,Event
+D-1020,Nordic Plasma,Logistics,EMEA,J. Okafor,Closed Won,32000,2025-02-25,2025-05-19,Event
+D-1021,Aether Analytics,Pharma,North America,R. Nair,Qualified,64000,2025-02-08,,Outbound
+D-1022,Keystone Financial,Pharma,LATAM,J. Okafor,Proposal,35000,2025-09-04,,Event
+D-1023,BlueRiver Logistics,Pharma,North America,P. Iyer,Qualified,27000,2025-10-12,,Referral
+D-1024,Meridian Pharma,pharma,EMEA,A. Sharma,Discovery,69000,2025-10-27,,Partner
+D-1025,Northwind Energy,Pharma,North America,M. Costa,Discovery,59000,2025-05-01,,Partner
+D-1026,Cobalt Diagnostics,Logistics,EMEA,P. Iyer,Negotiation,41000,2025-06-11,,Referral
+D-1027,Cornerstone Build Co,Engineering,APAC,R. Nair,Proposal,9000,2025-02-07,,Referral
+D-1028,Pinnacle Foods,Pharma,APAC,P. Iyer,Closed Lost,324000,2025-05-06,2025-08-28,Inbound
+D-1029,Cobalt Diagnostics,Financial Services,EMEA,P. Iyer,Closed Lost,22000,2025-03-10,2025-06-05,Referral
+D-1030,Cornerstone Build Co,Logistics,APAC,A. Sharma,Qualified,72000,2025-05-16,,Inbound
+D-1031,Ironclad Systems,Logistics,North America,A. Sharma,Qualified,182000,2025-03-08,,Inbound
+D-1032,Nordic Plasma,Logistics,EMEA,A. Sharma,Closed Lost,398000,2025-03-18,2025-08-24,Referral
+D-1033,Atlas Engineering,financial services,LATAM,L. Zhang,Qualified,227000,2025-01-21,,Outbound
+D-1034,Orion Steelworks,Logistics,EMEA,J. Okafor,Closed Lost,30000,2025-05-02,2025-07-02,Outbound
+D-1035,Ironclad Systems,financial services,APAC,R. Nair,Closed Won,12000,2025-02-25,2025-06-22,Outbound
+D-1036,Cobalt Diagnostics,financial services,LATAM,P. Iyer,Discovery,59000,2025-04-09,,Partner
+D-1037,Meridian Pharma,pharma,LATAM,J. Okafor,Qualified,3000000,2025-01-15,,Referral
+D-1038,Cobalt Diagnostics,Pharma,LATAM,A. Sharma,Proposal,22000,2025-09-19,,Partner
+D-1039,Orion Steelworks,financial services,North America,P. Iyer,Closed Lost,135000,2025-10-03,2025-12-12,Referral
+D-1040,Nordic Plasma,Engineering,LATAM,P. Iyer,Proposal,251000,2025-07-29,,Event
+D-1041,Aether Analytics,Pharma,APAC,J. Okafor,Negotiation,80000,2025-03-31,,Outbound
+D-1042,Ironclad Systems,Engineering,LATAM,P. Iyer,Proposal,49000,2025-10-24,,Outbound
+D-1043,Sterling Devices,Financial Services,EMEA,R. Nair,Negotiation,73000,2025-05-26,,Outbound
+D-1044,Lumen Health,Engineering,LATAM,M. Costa,Discovery,86000,2025-05-06,,Event
+D-1045,Granite Holdings,Pharma ,North America,L. Zhang,Qualified,21000,2025-01-03,,Outbound
+D-1046,Cresco Materials,financial services,LATAM,L. Zhang,Closed Lost,371000,2025-03-04,2025-07-18,Partner
+D-1047,Cobalt Diagnostics,Engineering,APAC,L. Zhang,Proposal,28000,2025-10-08,,Event
+D-1048,Cobalt Diagnostics,financial services,APAC,L. Zhang,Negotiation,64000,2025-05-21,,Inbound
+D-1049,Lumen Health,Logistics,APAC,L. Zhang,Discovery,57000,2025-04-29,,Event
+D-1050,Helix Biologics,Logistics,LATAM,A. Sharma,Proposal,399000,2025-04-16,,Referral
+D-1051,Sterling Devices,Pharma ,EMEA,J. Okafor,Qualified,379000,2025-07-19,,Event
+D-1052,Nordic Plasma,Pharma,LATAM,L. Zhang,Proposal,59000,2025-07-19,,Partner
+D-1053,Vantage Capital,Pharma,APAC,M. Costa,Negotiation,62000,2025-02-12,,Referral
+D-1054,Cobalt Diagnostics,pharma,LATAM,A. Sharma,Qualified,56000,2025-06-17,,Partner
+D-1055,Sterling Devices,Engineering,North America,L. Zhang,Discovery,36000,2025-06-29,,Outbound
+D-1056,Cobalt Diagnostics,financial services,EMEA,L. Zhang,Qualified,80000,2025-08-31,,Partner
+D-1057,Pinnacle Foods,Logistics,LATAM,P. Iyer,Closed Lost,47000,2025-02-28,2025-04-30,Outbound
+D-1058,Meridian Pharma,financial services,LATAM,P. Iyer,Discovery,161000,2025-05-05,,Referral
+D-1059,Lumen Health,financial services,LATAM,P. Iyer,Discovery,9000,2025-06-24,,Outbound
+D-1060,Ironclad Systems,Logistics,APAC,J. Okafor,Proposal,86000,2025-09-25,,Outbound
+D-1061,Cresco Materials,Logistics,APAC,A. Sharma,Closed Won,337000,2025-02-14,2025-05-16,Event
+D-1062,Cobalt Diagnostics,Financial Services,North America,L. Zhang,Closed Won,53000,2025-04-04,2025-08-26,Outbound
+D-1063,Solace Therapeutics,Pharma ,LATAM,A. Sharma,Discovery,223000,2025-07-28,,Inbound
+D-1064,Solace Therapeutics,financial services,LATAM,P. Iyer,Qualified,47000,2025-07-27,,Partner
+D-1065,Atlas Engineering,Engineering,APAC,A. Sharma,Qualified,42000,2025-08-21,,Partner
+D-1066,Northwind Energy,Financial Services,North America,R. Nair,Closed Lost,241000,2025-04-05,2025-06-13,Referral
+D-1067,Cobalt Diagnostics,Pharma,North America,L. Zhang,Qualified,46000,2025-04-02,,Referral
+D-1068,Solace Therapeutics,Pharma ,LATAM,J. Okafor,Closed Won,9000,2025-03-06,2025-07-29,Outbound
+D-1069,Cornerstone Build Co,Pharma,EMEA,R. Nair,Closed Lost,16000,2025-05-10,2025-09-29,Partner
+D-1070,Cresco Materials,Engineering,LATAM,M. Costa,Closed Lost,313000,2025-02-13,2025-05-07,Event
+D-1071,Atlas Engineering,Engineering,EMEA,J. Okafor,Qualified,130000,2025-08-08,,Inbound
+D-1072,Lumen Health,Pharma ,LATAM,J. Okafor,Discovery,78000,2025-03-30,,Inbound
+D-1073,Northwind Energy,Engineering,LATAM,A. Sharma,Qualified,17000,2025-05-25,,Partner
+D-1074,Vantage Capital,Financial Services,APAC,M. Costa,Qualified,42000,2025-03-18,,Inbound
+D-1075,Solace Therapeutics,Pharma ,North America,L. Zhang,Proposal,356000,2025-06-05,,Inbound
+D-1076,Northwind Energy,Pharma,APAC,L. Zhang,Closed Lost,217000,2025-06-15,2025-09-07,Inbound
+D-1077,Northwind Energy,Logistics,LATAM,A. Sharma,Closed Won,74000,2025-03-31,2025-08-18,Event
+D-1078,Lumen Health,Pharma ,APAC,P. Iyer,Qualified,21000,2025-06-20,,Event
+D-1079,Orion Steelworks,pharma,LATAM,L. Zhang,Closed Won,19000,2025-10-09,2025-11-07,Inbound
+D-1080,Granite Holdings,financial services,LATAM,P. Iyer,Negotiation,67000,2025-10-05,,Event
+D-1081,Solace Therapeutics,pharma,North America,P. Iyer,Closed Won,24000,2025-04-15,2025-07-12,Partner
+D-1082,Cornerstone Build Co,Engineering,North America,M. Costa,Closed Won,9000,2025-03-23,2025-06-30,Inbound
+D-1083,Cobalt Diagnostics,Logistics,LATAM,M. Costa,Negotiation,360000,2025-03-20,,Outbound
+D-1084,Nordic Plasma,pharma,APAC,M. Costa,Proposal,360000,2025-03-16,,Referral
+D-1085,Northwind Energy,Pharma ,EMEA,M. Costa,Closed Lost,252000,2025-09-17,2025-12-14,Partner
+D-1086,Orion Steelworks,Engineering,EMEA,L. Zhang,Proposal,77000,2025-06-20,,Event
+D-1087,Keystone Financial,Logistics,EMEA,M. Costa,Qualified,342000,2025-07-30,,Inbound
+D-1088,Ironclad Systems,Pharma,EMEA,M. Costa,Discovery,,2025-06-19,,Outbound
+D-1089,Cornerstone Build Co,financial services,LATAM,J. Okafor,Discovery,303000,2025-05-16,,Event
+D-1090,Cornerstone Build Co,Logistics,North America,P. Iyer,Closed Lost,38000,2025-01-19,2025-02-25,Inbound
+D-1091,Pinnacle Foods,financial services,APAC,M. Costa,Proposal,11000,2025-06-03,,Outbound
+D-1092,Cornerstone Build Co,Logistics,EMEA,M. Costa,Qualified,80000,2025-07-30,,Partner
+D-1093,Helix Biologics,Pharma ,APAC,P. Iyer,Discovery,40000,2025-08-25,,Partner
+D-1094,Lumen Health,Financial Services,LATAM,J. Okafor,Discovery,253000,2025-08-15,,Outbound
+D-1095,Northwind Energy,Financial Services,APAC,A. Sharma,Closed Lost,56000,2025-09-05,2025-10-22,Event
+D-1096,Sterling Devices,financial services,EMEA,P. Iyer,Qualified,85000,2025-10-17,,Outbound
+D-1097,Ironclad Systems,Pharma,APAC,P. Iyer,Negotiation,20000,2025-03-12,,Outbound
+D-1098,Nordic Plasma,financial services,APAC,R. Nair,Discovery,49000,2025-06-01,,Referral
+D-1099,Nordic Plasma,Engineering,LATAM,L. Zhang,Closed Lost,51000,2025-09-04,2025-12-08,Referral
+D-1100,Ironclad Systems,financial services,APAC,L. Zhang,Discovery,9000,2025-07-22,,Event
+D-1101,Aether Analytics,financial services,EMEA,P. Iyer,Closed Won,112000,2025-07-10,2025-08-26,Inbound
+D-1102,Meridian Pharma,Pharma,APAC,M. Costa,Negotiation,46000,2025-08-26,,Inbound
+D-1103,Aether Analytics,Logistics,EMEA,M. Costa,Discovery,57000,2025-10-03,,Inbound
+D-1104,Ironclad Systems,Engineering,APAC,A. Sharma,Closed Won,55000,2025-07-28,2025-10-27,Referral
+D-1105,Atlas Engineering,Pharma ,North America,P. Iyer,Negotiation,15000,2025-07-03,,Outbound
+D-1106,Northwind Energy,Engineering,North America,L. Zhang,Negotiation,14000,2025-01-11,,Outbound
+D-1107,Nordic Plasma,Life Sciences,APAC,R. Nair,Negotiation,26000,2025-04-30,,Inbound
+D-1108,Northwind Energy,financial services,North America,R. Nair,Negotiation,24000,2025-01-14,,Referral
+D-1109,Ironclad Systems,financial services,North America,M. Costa,Discovery,22000,2025-08-04,,Partner
+D-1110,Helix Biologics,Pharma,LATAM,M. Costa,Qualified,334000,2025-01-23,,Event
+D-1111,Nordic Plasma,pharma,EMEA,J. Okafor,Closed Won,264000,2025-09-09,2026-01-20,Partner
+D-1112,Ironclad Systems,Logistics,North America,P. Iyer,Negotiation,56000,2025-10-08,,Inbound
+D-1113,Orion Steelworks,Pharma ,LATAM,M. Costa,Closed Won,65000,2025-10-10,2025-12-24,Inbound
+D-1114,Solace Therapeutics,pharma,North America,A. Sharma,Qualified,178000,2025-06-10,,Inbound
+D-1115,Aether Analytics,financial services,North America,M. Costa,Proposal,130000,2025-07-10,,Referral
+D-1116,Atlas Engineering,Engineering,EMEA,P. Iyer,Closed Lost,84000,2025-08-05,2025-09-07,Event
+D-1117,Cobalt Diagnostics,Engineering,LATAM,L. Zhang,Qualified,52000,2025-02-25,,Partner
+D-1118,Vantage Capital,Financial Services,APAC,J. Okafor,Negotiation,11000,2025-10-13,,Referral
+D-1119,Helix Biologics,pharma,EMEA,M. Costa,Discovery,80000,2025-03-15,,Event
+D-1120,Cresco Materials,pharma,North America,R. Nair,Proposal,266000,2025-03-22,,Outbound
+D-1121,Cresco Materials,Pharma ,LATAM,J. Okafor,Closed Won,64000,2025-01-26,2025-03-07,Outbound
+D-1122,Northwind Energy,Pharma ,APAC,A. Sharma,Closed Won,245000,2025-02-28,2025-06-16,Outbound
+D-1123,Nordic Plasma,Financial Services,APAC,J. Okafor,Proposal,8000,2025-01-29,,Inbound
+D-1124,Sterling Devices,financial services,North America,M. Costa,Discovery,294000,2025-08-09,,Inbound
+D-1125,Northwind Energy,Logistics,LATAM,J. Okafor,Proposal,48000,2025-08-24,,Inbound
+D-1126,Verda Life Sciences,pharma,LATAM,A. Sharma,Proposal,335000,2025-06-16,,Outbound
+D-1127,Orion Steelworks,Engineering,APAC,R. Nair,Proposal,18000,2025-07-25,,Inbound
+D-1128,Verda Life Sciences,Life Sciences,EMEA,A. Sharma,Proposal,73000,2025-02-28,,Outbound
+D-1129,Solace Therapeutics,Pharma ,LATAM,P. Iyer,Qualified,85000,2025-03-30,,Partner
+D-1130,Cornerstone Build Co,Pharma ,LATAM,P. Iyer,Negotiation,48000,2025-06-15,,Referral
+D-1131,Ironclad Systems,Pharma,North America,J. Okafor,Closed Won,17000,2025-01-29,2025-05-19,Referral
+D-1132,Ironclad Systems,Pharma,LATAM,L. Zhang,Discovery,84000,2025-02-16,,Outbound
+D-1133,Atlas Engineering,financial services,North America,L. Zhang,Qualified,27000,2025-09-01,,Outbound
+D-1134,Vantage Capital,financial services,APAC,J. Okafor,Discovery,367000,2025-08-13,,Event
+D-1135,Orion Steelworks,pharma,LATAM,J. Okafor,Proposal,84000,2025-06-23,,Referral
+D-1136,Pinnacle Foods,Logistics,EMEA,L. Zhang,Closed Won,82000,2025-03-18,2025-07-01,Inbound
+D-1137,Granite Holdings,pharma,LATAM,L. Zhang,Qualified,165000,2025-07-12,,Referral
+D-1138,BlueRiver Logistics,Engineering,EMEA,R. Nair,Discovery,35000,2025-06-08,,Inbound
+D-1139,Orion Steelworks,Life Sciences,LATAM,R. Nair,Qualified,72000,2025-02-21,,Outbound
+D-1140,Sterling Devices,Pharma ,APAC,P. Iyer,Qualified,13000,2025-03-26,,Event
+D-1141,Northwind Energy,Pharma ,LATAM,J. Okafor,Qualified,68000,2025-05-03,,Event
+D-1142,Solace Therapeutics,financial services,North America,P. Iyer,Proposal,2000000,2025-08-03,,Partner
+D-1143,Nordic Plasma,Logistics,North America,R. Nair,Closed Won,330000,2025-05-26,2025-07-06,Event
+D-1144,Sterling Devices,Logistics,North America,J. Okafor,Closed Lost,58000,2025-01-14,2025-05-20,Outbound
+D-1145,Pinnacle Foods,Pharma ,EMEA,P. Iyer,Discovery,50000,2025-02-20,,Event
+D-1146,Nordic Plasma,Logistics,North America,J. Okafor,Proposal,18000,2025-01-03,,Outbound
+D-1147,Atlas Engineering,Pharma ,North America,P. Iyer,Qualified,38000,2025-01-25,,Partner
+D-1148,Verda Life Sciences,Engineering,LATAM,R. Nair,Negotiation,100000,2025-03-15,,Inbound
+D-1149,Granite Holdings,Pharma,LATAM,M. Costa,Proposal,378000,2025-07-04,,Inbound
+D-1150,Verda Life Sciences,Engineering,North America,L. Zhang,Negotiation,40000,2025-07-11,,Referral
+D-1151,Ironclad Systems,Pharma ,EMEA,R. Nair,Discovery,189000,2025-06-30,,Inbound
+D-1152,Meridian Pharma,financial services,APAC,L. Zhang,Closed Won,45000,2025-08-23,2025-09-21,Event
+D-1153,Verda Life Sciences,Pharma,APAC,J. Okafor,Closed Lost,12000,2025-10-06,2026-02-24,Inbound
+D-1154,Solace Therapeutics,Pharma ,APAC,L. Zhang,Closed Won,64000,2025-08-12,2025-12-12,Referral
+D-1155,Pinnacle Foods,financial services,North America,A. Sharma,Closed Won,192000,2025-08-06,2025-09-15,Referral
+D-1156,Ironclad Systems,financial services,LATAM,A. Sharma,Negotiation,65000,2025-06-06,,Referral
+D-1157,Keystone Financial,financial services,EMEA,A. Sharma,Negotiation,43000,2025-08-11,,Outbound
+D-1158,Verda Life Sciences,financial services,LATAM,L. Zhang,Closed Won,220000,2025-08-13,2025-09-10,Inbound
+D-1159,Northwind Energy,Life Sciences,APAC,M. Costa,Negotiation,55000,2025-08-19,,Referral
+D-1160,Granite Holdings,Logistics,North America,J. Okafor,Negotiation,11000,2025-05-08,,Referral
+D-1161,Cornerstone Build Co,Pharma ,EMEA,P. Iyer,Closed Won,70000,2025-04-20,2025-07-22,Event
+D-1162,Pinnacle Foods,Life Sciences,EMEA,J. Okafor,Closed Lost,78000,2025-06-13,2025-09-29,Partner
+D-1163,Verda Life Sciences,financial services,LATAM,L. Zhang,Qualified,25000,2025-04-13,,Outbound
+D-1164,Solace Therapeutics,Logistics,LATAM,L. Zhang,Negotiation,303000,2025-02-14,,Inbound
+D-1165,Granite Holdings,financial services,EMEA,L. Zhang,Discovery,17000,2025-06-12,,Partner
+D-1166,Granite Holdings,Life Sciences,APAC,R. Nair,Qualified,63000,2025-03-08,,Outbound
+D-1167,Cobalt Diagnostics,Engineering,APAC,R. Nair,Qualified,52000,2025-04-26,,Referral
+D-1168,Northwind Energy,Life Sciences,EMEA,P. Iyer,Negotiation,186000,2025-02-17,,Partner
+D-1169,Northwind Energy,Financial Services,EMEA,L. Zhang,Closed Won,123000,2025-06-22,2025-07-22,Event
+D-1170,Pinnacle Foods,Pharma ,EMEA,P. Iyer,Negotiation,88000,2025-01-16,,Event
+D-1171,Solace Therapeutics,Pharma ,EMEA,J. Okafor,Qualified,28000,2025-02-07,,Partner
+D-1172,Granite Holdings,pharma,APAC,R. Nair,Discovery,59000,2025-06-13,,Event
+D-1173,Pinnacle Foods,Logistics,LATAM,R. Nair,Discovery,39000,2025-08-19,,Outbound
+D-1174,Ironclad Systems,Pharma ,APAC,M. Costa,Closed Won,355000,2025-10-23,2026-01-31,Inbound
+D-1175,Northwind Energy,financial services,North America,A. Sharma,Discovery,72000,2025-07-21,,Referral
+D-1176,Lumen Health,Life Sciences,APAC,P. Iyer,Proposal,44000,2025-08-29,,Referral
+D-1177,BlueRiver Logistics,financial services,APAC,A. Sharma,Closed Won,391000,2025-07-07,2025-08-07,Event
+D-1178,Atlas Engineering,Logistics,APAC,J. Okafor,Proposal,43000,2025-10-09,,Partner
+D-1179,Meridian Pharma,Pharma,North America,R. Nair,Closed Lost,305000,2025-03-15,2025-05-24,Referral
+D-1180,Orion Steelworks,financial services,EMEA,M. Costa,Closed Won,27000,2025-09-23,2026-02-06,Partner
+D-1181,Northwind Energy,Financial Services,LATAM,A. Sharma,Closed Won,73000,2025-06-03,2025-09-17,Referral
+D-1182,Helix Biologics,Pharma ,APAC,P. Iyer,Qualified,257000,2025-02-26,,Partner
+D-1183,Cresco Materials,Logistics,EMEA,P. Iyer,Negotiation,187000,2025-01-27,,Outbound
+D-1184,Lumen Health,Life Sciences,LATAM,P. Iyer,Discovery,10000,2025-02-26,,Outbound
+D-1185,Aether Analytics,financial services,LATAM,L. Zhang,Proposal,15000,2025-08-30,,Event
+D-1186,Verda Life Sciences,Financial Services,LATAM,R. Nair,Qualified,275000,2025-03-30,,Outbound
+D-1187,BlueRiver Logistics,Pharma ,APAC,M. Costa,Qualified,247000,2025-06-02,,Referral
+D-1188,Aether Analytics,Logistics,LATAM,J. Okafor,Negotiation,393000,2025-05-21,,Outbound
+D-1189,Cobalt Diagnostics,Pharma ,EMEA,R. Nair,Qualified,326000,2025-05-28,,Partner
+D-1190,Northwind Energy,Engineering,EMEA,A. Sharma,Qualified,,2025-10-15,,Partner
+D-1191,Solace Therapeutics,pharma,EMEA,A. Sharma,Qualified,20000,2025-04-30,,Partner
+D-1192,Orion Steelworks,Financial Services,North America,A. Sharma,Closed Lost,69000,2025-03-22,2025-07-24,Partner
+D-1193,Keystone Financial,Pharma ,EMEA,P. Iyer,Qualified,30000,2025-01-20,,Referral
+D-1194,Pinnacle Foods,Pharma ,LATAM,R. Nair,Closed Lost,85000,2025-01-05,2025-04-11,Partner
+D-1195,Ironclad Systems,Financial Services,EMEA,A. Sharma,Proposal,183000,2025-04-09,,Referral
+D-1196,Granite Holdings,financial services,North America,M. Costa,Closed Won,86000,2025-10-18,2025-12-26,Inbound
+D-1197,Cobalt Diagnostics,Logistics,EMEA,M. Costa,Qualified,69000,2025-03-13,,Referral
+D-1198,Atlas Engineering,Pharma ,APAC,R. Nair,Closed Lost,41000,2025-06-04,2025-06-26,Event
+D-1199,Sterling Devices,Engineering,EMEA,M. Costa,Closed Won,288000,2025-06-09,2025-07-29,Outbound
+D-1200,BlueRiver Logistics,Engineering,North America,L. Zhang,Proposal,341000,2025-07-11,,Event
+D-1201,Aether Analytics,Engineering,EMEA,R. Nair,Proposal,17000,2025-07-05,,Referral
+D-1202,Granite Holdings,Pharma ,North America,M. Costa,Closed Won,34000,2025-08-15,2025-10-03,Outbound
+D-1203,Pinnacle Foods,Pharma,LATAM,J. Okafor,Proposal,15000,2025-08-22,,Inbound
+D-1204,Cornerstone Build Co,Pharma,North America,M. Costa,Closed Won,276000,2025-10-24,2025-12-01,Inbound
+D-1205,Keystone Financial,Pharma ,LATAM,M. Costa,Qualified,90000,2025-04-03,,Inbound
+D-1206,Keystone Financial,Life Sciences,EMEA,A. Sharma,Closed Won,191000,2025-10-04,2025-11-27,Inbound
+D-1207,Sterling Devices,Pharma ,APAC,R. Nair,Closed Lost,62000,2025-08-26,2026-02-01,Referral
+D-1208,BlueRiver Logistics,pharma,North America,L. Zhang,Qualified,12000,2025-02-27,,Inbound
+D-1209,Sterling Devices,Engineering,North America,R. Nair,Proposal,13000,2025-01-25,,Partner
+D-1210,Pinnacle Foods,Life Sciences,EMEA,M. Costa,Closed Lost,81000,2025-04-30,2025-08-09,Referral
+D-1211,Solace Therapeutics,Pharma,APAC,P. Iyer,Qualified,318000,2025-10-13,,Event
+D-1212,Vantage Capital,Pharma ,EMEA,R. Nair,Closed Won,27000,2025-06-13,2025-10-17,Referral
+D-1213,Aether Analytics,Life Sciences,LATAM,R. Nair,Closed Won,79000,2025-03-15,2025-07-31,Referral
+D-1214,BlueRiver Logistics,Pharma,APAC,M. Costa,Qualified,147000,2025-02-10,,Partner
+D-1215,Solace Therapeutics,Engineering,APAC,J. Okafor,Negotiation,32000,2025-02-07,,Inbound
+D-1216,Cresco Materials,Engineering,LATAM,R. Nair,Qualified,224000,2025-04-08,,Partner
+D-1217,Verda Life Sciences,Financial Services,APAC,J. Okafor,Qualified,373000,2025-05-25,,Partner
+D-1218,Orion Steelworks,Logistics,North America,L. Zhang,Closed Lost,48000,2025-08-27,2025-10-11,Outbound
+D-1219,Lumen Health,Financial Services,EMEA,R. Nair,Closed Won,396000,2025-01-09,2025-04-05,Referral
+D-1220,Orion Steelworks,Financial Services,LATAM,P. Iyer,Qualified,381000,2025-10-19,,Event
